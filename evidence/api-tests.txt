@@ -1,0 +1,17 @@
+npm notice run university-adoptions@1.0.0 test
+npm notice run node --test
+✔ GET /api/adoptions returns all records in chronological order (202.78095ms)
+✔ GET /api/adoptions/14 returns the requested adoption (17.261884ms)
+✔ unknown adoption returns a JSON 404 (11.511272ms)
+✔ invalid adoption IDs return a JSON 400 (16.931712ms)
+✔ university endpoint returns all six matching adoptions (10.161491ms)
+✔ unknown university returns an empty array (10.622181ms)
+✔ invalid university ID returns 400 (3.579362ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 963.818664

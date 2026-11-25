@@ -1,6 +1,6 @@
 # Dataset de adopciones académicas
 
-Estado: esquema aprobado por el usuario; dataset sintético creado en [data/adoptions.json](data/adoptions.json).
+Estado: esquema aprobado por el usuario; dataset sintético creado en [data/adoptions.json](../data/adoptions.json).
 
 El PDF exige AdoptionID, UniversityID y una fecha de adopción; no describe
 el resto del esquema ni define el significado de la adopción. Se propone

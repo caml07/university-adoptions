@@ -1,0 +1,70 @@
+npm notice run university-adoptions@1.0.0 test
+npm notice run node --test
+✔ GET /api/adoptions returns all records in chronological order (183.199866ms)
+✖ GET /api/adoptions/14 returns the requested adoption (11.898437ms)
+✖ unknown adoption returns a JSON 404 (8.171121ms)
+✖ invalid adoption IDs return a JSON 400 (13.870307ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 1
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 899.575673
+
+✖ failing tests:
+
+test at test/adoptions.test.js:34:1
+✖ GET /api/adoptions/14 returns the requested adoption (11.898437ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  404 !== 200
+
+      at TestContext.<anonymous> (file:///home/caml/Documents/ACADEMICS/3_Junior_Year/FALL_2026/COP3851_Web_Development_II/PROJECTS/CH14_PROJECT_2/test/adoptions.test.js:36:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/adoptions.test.js:40:1
+✖ unknown adoption returns a JSON 404 (8.171121ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /application\/json/. Input:
+
+  'text/html; charset=utf-8'
+
+      at TestContext.<anonymous> (file:///home/caml/Documents/ACADEMICS/3_Junior_Year/FALL_2026/COP3851_Web_Development_II/PROJECTS/CH14_PROJECT_2/test/adoptions.test.js:43:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'text/html; charset=utf-8',
+    expected: /application\/json/,
+    operator: 'match',
+    diff: 'simple'
+  }
+
+test at test/adoptions.test.js:46:1
+✖ invalid adoption IDs return a JSON 400 (13.870307ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  404 !== 400
+
+      at TestContext.<anonymous> (file:///home/caml/Documents/ACADEMICS/3_Junior_Year/FALL_2026/COP3851_Web_Development_II/PROJECTS/CH14_PROJECT_2/test/adoptions.test.js:49:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

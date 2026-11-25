@@ -1,0 +1,17 @@
+{
+  "name": "university-adoptions",
+  "version": "1.0.0",
+  "description": "Signature Assignment de Web Development II (COP3851).",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^7.9.1"
+  }
+}

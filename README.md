@@ -2,12 +2,12 @@
 
 Signature Assignment de Web Development II (COP3851).
 
-Proyecto en fase de planificación. API de adopciones con Node.js, MongoDB
-en Podman y frontend React, acompañado de un informe de validación W3C.
+API de adopciones con Node.js y MongoDB en Podman. Frontend React e
+informe de validación W3C pendientes.
 
-- [Plan y requisitos](PLAN.md)
-- [Rúbrica de evaluación](RUBRIC.md)
-- [Contrato y procedencia del dataset sintético](DATASET.md)
+- [Plan y requisitos](docs/PLAN.md)
+- [Rúbrica de evaluación](docs/RUBRIC.md)
+- [Contrato y procedencia del dataset sintético](docs/DATASET.md)
 - [Datos de adopciones](data/adoptions.json)
 - [Enunciado original (copia local)](sources/Chapter%2014%20Project%202.pdf)
 
@@ -36,4 +36,28 @@ podman stop cop3851-ch14-project2-mongo
 
 Para reanudarlo, ejecutar nuevamente el script. No se configura inicio automático.
 
-La API y el frontend todavía no están implementados.
+## API REST
+
+Con MongoDB activo, ejecutar:
+
+```sh
+npm ci
+npm start
+```
+
+La API escucha en http://127.0.0.1:3000 por defecto. Variables opcionales:
+`PORT`, `MONGODB_URI` y `MONGODB_DB`.
+
+| Método y ruta | Resultado |
+|---|---|
+| GET /api/adoptions | Array ordenado por fecha ascendente e ID |
+| GET /api/adoptions/14 | Objeto de adopción |
+| GET /api/adoptions/university/100724 | Array de seis adopciones |
+
+Los IDs no válidos devuelven 400; una adopción inexistente, 404;
+una universidad sin registros, un array vacío con 200.
+
+`npm test` ejecuta siete pruebas HTTP contra el MongoDB local.
+Evidencia: [resultados](evidence/api-tests.txt).
+El frontend utilizará un proxy de desarrollo para /api y no necesitará CORS.
+Ver [diseño](docs/DESIGN.md).

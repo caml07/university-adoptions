@@ -1,0 +1,73 @@
+npm notice run university-adoptions@1.0.0 test
+npm notice run node --test
+✔ GET /api/adoptions returns all records in chronological order (152.792557ms)
+✔ GET /api/adoptions/14 returns the requested adoption (12.013226ms)
+✔ unknown adoption returns a JSON 404 (8.768726ms)
+✔ invalid adoption IDs return a JSON 400 (12.718709ms)
+✖ university endpoint returns all six matching adoptions (7.189519ms)
+✖ unknown university returns an empty array (6.870324ms)
+✖ invalid university ID returns 400 (5.549205ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 4
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 739.618277
+
+✖ failing tests:
+
+test at test/adoptions.test.js:54:1
+✖ university endpoint returns all six matching adoptions (7.189519ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  404 !== 200
+
+      at TestContext.<anonymous> (file:///home/caml/Documents/ACADEMICS/3_Junior_Year/FALL_2026/COP3851_Web_Development_II/PROJECTS/CH14_PROJECT_2/test/adoptions.test.js:56:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/adoptions.test.js:63:1
+✖ unknown university returns an empty array (6.870324ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  404 !== 200
+
+      at TestContext.<anonymous> (file:///home/caml/Documents/ACADEMICS/3_Junior_Year/FALL_2026/COP3851_Web_Development_II/PROJECTS/CH14_PROJECT_2/test/adoptions.test.js:65:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/adoptions.test.js:69:1
+✖ invalid university ID returns 400 (5.549205ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  404 !== 400
+
+      at TestContext.<anonymous> (file:///home/caml/Documents/ACADEMICS/3_Junior_Year/FALL_2026/COP3851_Web_Development_II/PROJECTS/CH14_PROJECT_2/test/adoptions.test.js:71:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
