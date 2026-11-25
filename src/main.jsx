@@ -142,7 +142,7 @@ function App() {
             <span className="year">2026</span>
           </div>
         </section>
-        <section className="workspace" aria-labelledby="explore-title">
+        <div className="workspace">
           <aside className="controls">
             <h2 id="explore-title">Explore records</h2>
             <form
@@ -287,7 +287,7 @@ function App() {
               </div>
             )}
           </section>
-        </section>
+        </div>
       </main>
       <footer className="shell footer">
         <span>University Textbook Portal</span>

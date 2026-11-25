@@ -1,0 +1,192 @@
+{
+  "cssvalidation" : {
+     "uri"       : "styles.css",
+     "checkedby" : "http://www.w3.org/2005/07/css-validator",
+     "csslevel"  : "css3",
+     "date"      : "2026-11-25T05:36:46Z",
+     "timestamp" : "1795628206036",
+     "validity"  : true,
+     "result"    : {
+		"errorcount"   : 0,
+		"warningcount" : 22
+                   }
+       ,
+     "warnings"   : [
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 355,
+         "message" :  "Redefinition of \u201Cwidth\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 361,
+         "message" :  "Redefinition of \u201Cpadding-bottom\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 361,
+         "message" :  "Redefinition of \u201Cpadding-left\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 361,
+         "message" :  "Redefinition of \u201Cpadding-top\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 361,
+         "message" :  "Redefinition of \u201Cpadding-right\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 362,
+         "message" :  "Redefinition of \u201Cmargin-bottom\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 362,
+         "message" :  "Redefinition of \u201Cmargin-left\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 362,
+         "message" :  "Redefinition of \u201Cmargin-top\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 362,
+         "message" :  "Redefinition of \u201Cmargin-right\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 365,
+         "message" :  "Redefinition of \u201Cgrid-template-columns\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 366,
+         "message" :  "Redefinition of \u201Cgap\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 369,
+         "message" :  "Redefinition of \u201Cdisplay\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 372,
+         "message" :  "Redefinition of \u201Cpadding-bottom\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 372,
+         "message" :  "Redefinition of \u201Cpadding-left\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 372,
+         "message" :  "Redefinition of \u201Cpadding-top\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 372,
+         "message" :  "Redefinition of \u201Cpadding-right\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 375,
+         "message" :  "Redefinition of \u201Cpadding-bottom\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 375,
+         "message" :  "Redefinition of \u201Cpadding-left\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 375,
+         "message" :  "Redefinition of \u201Cpadding-top\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 375,
+         "message" :  "Redefinition of \u201Cpadding-right\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "$esc.java($warning.SourceFile)",
+         "line"    : 0,
+         "message" :  "Redefinition of \u201Ccolumn-gap\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "$esc.java($warning.SourceFile)",
+         "line"    : 0,
+         "message" :  "Redefinition of \u201Crow-gap\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+                     ]
+    }
+}

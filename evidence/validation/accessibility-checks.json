@@ -1,0 +1,15 @@
+{
+  "keyboardFirstTab": {
+    "opacity": "1",
+    "outline": "solid",
+    "tag": "A",
+    "text": "Skip to main content"
+  },
+  "mobile": {
+    "documentWidth": 375,
+    "labels": true,
+    "rows": 6,
+    "tableScrollable": true,
+    "width": 390
+  }
+}

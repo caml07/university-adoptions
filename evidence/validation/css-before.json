@@ -1,0 +1,280 @@
+{
+  "cssvalidation" : {
+     "uri"       : "styles.css",
+     "checkedby" : "http://www.w3.org/2005/07/css-validator",
+     "csslevel"  : "css3",
+     "date"      : "2026-11-25T05:35:34Z",
+     "timestamp" : "1795628134235",
+     "validity"  : true,
+     "result"    : {
+		"errorcount"   : 0,
+		"warningcount" : 33
+                   }
+       ,
+     "warnings"   : [
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 91,
+         "message" :  "You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.",
+         "type"    :  "no-color",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 144,
+         "message" :  "You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.",
+         "type"    :  "no-color",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 183,
+         "message" :  "Redefinition of \u201Cmargin-bottom\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 211,
+         "message" :  "You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.",
+         "type"    :  "no-color",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 224,
+         "message" :  "You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.",
+         "type"    :  "no-color",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 241,
+         "message" :  "You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.",
+         "type"    :  "no-color",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 259,
+         "message" :  "You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.",
+         "type"    :  "no-background-color",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 271,
+         "message" :  "You have no background-color set (or background-color is set to transparent) but you have set a color. Make sure that cascading of colors keeps the text reasonably legible.",
+         "type"    :  "no-background-color",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 283,
+         "message" :  "You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.",
+         "type"    :  "no-color",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 309,
+         "message" :  "You have no color set (or color is set to transparent) but you have set a background-color. Make sure that cascading of colors keeps the text reasonably legible.",
+         "type"    :  "no-color",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 332,
+         "message" :  "The property \u201Cclip\u201D is deprecated",
+         "type"    :  "deprecatedproperty",
+         "level"   : 0
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 347,
+         "message" :  "Redefinition of \u201Cwidth\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 353,
+         "message" :  "Redefinition of \u201Cpadding-bottom\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 353,
+         "message" :  "Redefinition of \u201Cpadding-left\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 353,
+         "message" :  "Redefinition of \u201Cpadding-top\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 353,
+         "message" :  "Redefinition of \u201Cpadding-right\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 354,
+         "message" :  "Redefinition of \u201Cmargin-bottom\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 354,
+         "message" :  "Redefinition of \u201Cmargin-left\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 354,
+         "message" :  "Redefinition of \u201Cmargin-top\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 354,
+         "message" :  "Redefinition of \u201Cmargin-right\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 357,
+         "message" :  "Redefinition of \u201Cgrid-template-columns\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 358,
+         "message" :  "Redefinition of \u201Cgap\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 361,
+         "message" :  "Redefinition of \u201Cdisplay\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 364,
+         "message" :  "Redefinition of \u201Cpadding-bottom\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 364,
+         "message" :  "Redefinition of \u201Cpadding-left\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 364,
+         "message" :  "Redefinition of \u201Cpadding-top\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 364,
+         "message" :  "Redefinition of \u201Cpadding-right\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 367,
+         "message" :  "Redefinition of \u201Cpadding-bottom\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 367,
+         "message" :  "Redefinition of \u201Cpadding-left\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 367,
+         "message" :  "Redefinition of \u201Cpadding-top\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 367,
+         "message" :  "Redefinition of \u201Cpadding-right\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "$esc.java($warning.SourceFile)",
+         "line"    : 0,
+         "message" :  "Redefinition of \u201Ccolumn-gap\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+     ,
+      {
+         "source"  : "$esc.java($warning.SourceFile)",
+         "line"    : 0,
+         "message" :  "Redefinition of \u201Crow-gap\u201D",
+         "type"    :  "redefinition",
+         "level"   : 2
+      }
+                     ]
+    }
+}
