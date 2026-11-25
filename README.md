@@ -3,7 +3,7 @@
 Signature Assignment de Web Development II (COP3851).
 
 API de adopciones con Node.js y MongoDB en Podman, con frontend React.
-Informe de validación W3C pendiente.
+Informe de validación W3C completado: [reporte](docs/VALIDATION_REPORT.md).
 
 - [Plan y requisitos](docs/PLAN.md)
 - [Rúbrica de evaluación](docs/RUBRIC.md)
@@ -65,3 +65,7 @@ con la API activa, ejecutar `npm run dev`; Vite usa un proxy para /api.
 Los tres modos de búsqueda fueron verificados en Terminal Browser.
 Capturas y resultados en `evidence/ui-*`.
 Ver [diseño](docs/DESIGN.md).
+
+## Validación W3C
+
+Ver [informe de validación](docs/VALIDATION_REPORT.md) y [registro de mensajes](docs/ISSUES.md). HTML final: 0 mensajes. CSS final: 0 errores y 22 advertencias intencionales de responsive, documentadas.

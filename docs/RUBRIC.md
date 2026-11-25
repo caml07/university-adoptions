@@ -20,15 +20,17 @@ Entrega: 25 Nov 2026, 11:00 AM CST. 1 intento. 100 puntos.
 | R4 | Explanation of Importance of Validation | 20% | Provides a detailed explanation of why validation matters (browser compatibility, accessibility, performance, maintainability, standards compliance). |
 | R5 | Professionalism & Clarity of Documentation | 20% | Clear, well-organized, professional writing; includes headings, formatting, and well-presented evidence. |
 
-## Checklist de salida (todo pendiente)
+## Checklist de salida (evidencia local)
 
-- [ ] R1: HTML y CSS iniciales y finales, capturas, logs, narrativa con pasos reproducibles.
-- [ ] R2: inventario exhaustivo de errores/advertencias reales, causa, categoría y ubicación.
-- [ ] R3: código antes/después para cada error, explicación y revalidación.
-- [ ] R4: explicación específica del proyecto de los cinco aspectos exigidos.
-- [ ] R5: informe con títulos, figuras numeradas, legibilidad y enlaces a evidencias.
-- [ ] Enunciado: dataset oficial, consultas, 3 endpoints, frontend React + fetch.
-- [ ] Accesibilidad y CSS optimizado comprobados.
-- [ ] Empaquetado y revisión final antes del envío manual.
+- [x] R1: HTML y CSS iniciales y finales, capturas, logs, narrativa con pasos reproducibles.
+- [x] R2: inventario exhaustivo de errores/advertencias reales, causa, categoría y ubicación.
+- [x] R3: código antes/después para cada error, explicación y revalidación.
+- [x] R4: explicación específica del proyecto de los cinco aspectos exigidos.
+- [x] R5: informe con títulos, figuras numeradas, legibilidad y enlaces a evidencias.
+- [x] Consultas, tres endpoints y frontend React + fetch.
+- [ ] Dataset oficial no disponible; sustituto sintético documentado.
+- [x] Comprobaciones puntuales de teclado, etiquetas, responsive y CSS (sin auditoría completa WCAG).
+- [x] ZIP local y revisión de su contenido.
+- [ ] Entrega manual en Blackboard.
 
 No asignar una nota propia ni garantizar 100; la evaluación corresponde al profesor.
