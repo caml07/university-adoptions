@@ -1,0 +1,72 @@
+MongoDB version:
+8.0.38
+db.adoptions.countDocuments({})
+24
+db.adoptions.findOne({AdoptionID:14})
+{
+  _id: ObjectId('6b070f576ab520a39489e9f3'),
+  AdoptionID: 14,
+  UniversityID: 100724,
+  AdoptionDate: '2026-08-17',
+  UniversityName: 'Northbridge University',
+  BookTitle: 'Foundations of Web Development',
+  CourseCode: 'CS-301'
+}
+db.adoptions.find({UniversityID:100724}).toArray()
+[
+  {
+    _id: ObjectId('6b070f576ab520a39489e9f3'),
+    AdoptionID: 14,
+    UniversityID: 100724,
+    AdoptionDate: '2026-08-17',
+    UniversityName: 'Northbridge University',
+    BookTitle: 'Foundations of Web Development',
+    CourseCode: 'CS-301'
+  },
+  {
+    _id: ObjectId('6b070f576ab520a39489e9f4'),
+    AdoptionID: 1,
+    UniversityID: 100724,
+    AdoptionDate: '2026-09-11',
+    UniversityName: 'Northbridge University',
+    BookTitle: 'Foundations of Web Development',
+    CourseCode: 'CS-301'
+  },
+  {
+    _id: ObjectId('6b070f576ab520a39489e9f7'),
+    AdoptionID: 21,
+    UniversityID: 100724,
+    AdoptionDate: '2026-08-10',
+    UniversityName: 'Northbridge University',
+    BookTitle: 'Introduction to Software Engineering',
+    CourseCode: 'CS-303'
+  },
+  {
+    _id: ObjectId('6b070f576ab520a39489e9fa'),
+    AdoptionID: 17,
+    UniversityID: 100724,
+    AdoptionDate: '2026-10-13',
+    UniversityName: 'Northbridge University',
+    BookTitle: 'Essentials of Human-Computer Interaction',
+    CourseCode: 'CS-305'
+  },
+  {
+    _id: ObjectId('6b070f576ab520a39489ea00'),
+    AdoptionID: 5,
+    UniversityID: 100724,
+    AdoptionDate: '2026-10-15',
+    UniversityName: 'Northbridge University',
+    BookTitle: 'Essentials of Human-Computer Interaction',
+    CourseCode: 'CS-305'
+  },
+  {
+    _id: ObjectId('6b070f576ab520a39489ea02'),
+    AdoptionID: 9,
+    UniversityID: 100724,
+    AdoptionDate: '2026-08-12',
+    UniversityName: 'Northbridge University',
+    BookTitle: 'Introduction to Software Engineering',
+    CourseCode: 'CS-303'
+  }
+]
+PASS: 24 documents; AdoptionID 14 found; 6 university matches
