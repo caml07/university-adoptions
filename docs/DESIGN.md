@@ -19,7 +19,8 @@ blanco sobre Stone Brown 6.13:1; ink sobre Grey Olive 4.74:1,
 Ash Grey 6.48:1, Tea Green 9.84:1 y Frosted Mint 11.68:1.
 No usar texto blanco sobre los colores claros.
 
-Implementación pendiente con Impeccable: interfaz institucional en inglés,
-tipografía legible, tarjetas editoriales y filtros claros, sin imágenes
-innecesarias ni dependencias visuales adicionales. Verificar contraste
-efectivo, teclado, focus y responsive una vez implementado.
+Implementación: interfaz institucional en inglés, encabezado editorial de
+registro académico, formulario con tres modos, tabla semántica y sello
+de catálogo como detalle visual. Sin imágenes externas ni bibliotecas CSS.
+Pruebas de las tres consultas realizadas en navegador. Queda pendiente
+la validación W3C y la auditoría completa de accesibilidad.

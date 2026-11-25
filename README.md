@@ -2,8 +2,8 @@
 
 Signature Assignment de Web Development II (COP3851).
 
-API de adopciones con Node.js y MongoDB en Podman. Frontend React e
-informe de validación W3C pendientes.
+API de adopciones con Node.js y MongoDB en Podman, con frontend React.
+Informe de validación W3C pendiente.
 
 - [Plan y requisitos](docs/PLAN.md)
 - [Rúbrica de evaluación](docs/RUBRIC.md)
@@ -42,10 +42,11 @@ Con MongoDB activo, ejecutar:
 
 ```sh
 npm ci
+npm run build
 npm start
 ```
 
-La API escucha en http://127.0.0.1:3000 por defecto. Variables opcionales:
+La aplicación y la API escuchan en http://127.0.0.1:3090 por defecto. Variables opcionales:
 `PORT`, `MONGODB_URI` y `MONGODB_DB`.
 
 | Método y ruta | Resultado |
@@ -59,5 +60,8 @@ una universidad sin registros, un array vacío con 200.
 
 `npm test` ejecuta siete pruebas HTTP contra el MongoDB local.
 Evidencia: [resultados](evidence/api-tests.txt).
-El frontend utilizará un proxy de desarrollo para /api y no necesitará CORS.
+El build de React se sirve desde Express en el mismo origen. Para desarrollo,
+con la API activa, ejecutar `npm run dev`; Vite usa un proxy para /api.
+Los tres modos de búsqueda fueron verificados en Terminal Browser.
+Capturas y resultados en `evidence/ui-*`.
 Ver [diseño](docs/DESIGN.md).

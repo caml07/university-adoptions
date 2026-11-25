@@ -1,6 +1,6 @@
 # Chapter 14 Project 2 — Signature Assignment
 
-Estado: Batches 1 y 2 implementados y verificados; frontend y validación pendientes. Fecha: 2026-11-25.
+Estado: Batches 1 y 2 verificados; frontend implementado y tres consultas verificadas en navegador. Validación W3C pendiente. Fecha: 2026-11-25.
 Entrega Blackboard: 11:00 AM CST, un intento, 100 puntos.
 
 ## Fuentes y alcance
@@ -60,4 +60,4 @@ Los tiempos son presupuestos del plan, no una promesa de ejecución. Priorizar e
 - Dirección de orden y herramientas concretas propuestas; confirmar esquema y política del curso al implementar.
 - Batch 1: MongoDB 8.0.38 en Podman, puerto 27018, base/colección adoptions. Importación y consultas comprobadas: 24 documentos, AdoptionID 14 y seis resultados de UniversityID 100724. Evidencias en evidence/.
 - Batch 2: API Express 5 y driver MongoDB, tres endpoints verificados mediante siete pruebas de integración HTTP con la base real. Logs red/green en evidence/.
-- Batch 3: frontend React pendiente; paleta aprobada en [DESIGN.md](DESIGN.md). Validación W3C pendiente.
+- Batch 3: frontend React con paleta aprobada en [DESIGN.md](DESIGN.md); tres consultas verificadas en Terminal Browser (24, 1 y 6 registros). Evidencias en ../evidence/. Validación W3C pendiente.

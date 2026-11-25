@@ -1,0 +1,15 @@
+✓ Done
+{
+  "id": "#14",
+  "rows": 1,
+  "status": "1 record found"
+}
+✓ Screenshot saved to /home/caml/Documents/ACADEMICS/3_Junior_Year/FALL_2026/COP3851_Web_Development_II/PROJECTS/CH14_PROJECT_2/evidence/ui-adoption.png
+✓ Done
+✓ Done
+{
+  "rows": 6,
+  "status": "6 records found",
+  "url": "/api/adoptions/university/100724"
+}
+✓ Screenshot saved to /home/caml/Documents/ACADEMICS/3_Junior_Year/FALL_2026/COP3851_Web_Development_II/PROJECTS/CH14_PROJECT_2/evidence/ui-university.png
