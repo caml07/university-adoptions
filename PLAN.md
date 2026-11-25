@@ -55,7 +55,7 @@ Los tiempos son presupuestos del plan, no una promesa de ejecución. Priorizar e
 
 ## Bloqueos / decisiones
 
-- adoptions.json no encontrado en búsqueda de archivos de Documents, Downloads y Projects. El usuario autorizó crear un sustituto sintético; el esquema concreto sigue propuesto. No se conoce si el profesor acepta sustituir el archivo original.
+- adoptions.json no encontrado en búsqueda de archivos de Documents, Downloads y Projects. El usuario autorizó crear un sustituto sintético y aprobó el esquema; archivo creado en data/adoptions.json. No se conoce si el profesor acepta sustituir el archivo original.
 - Nombre de BD contradictorio en PDF: propuesta adoptions, no decisión aprobada.
 - Dirección de orden y herramientas concretas propuestas; confirmar esquema y política del curso al implementar.
 - No se ejecutó import, API, frontend ni validación; no existe todavía evidencia de cumplimiento.

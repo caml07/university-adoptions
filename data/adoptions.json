@@ -1,0 +1,194 @@
+[
+  {
+    "AdoptionID": 14,
+    "UniversityID": 100724,
+    "AdoptionDate": "2026-08-17",
+    "UniversityName": "Northbridge University",
+    "BookTitle": "Foundations of Web Development",
+    "CourseCode": "CS-301"
+  },
+  {
+    "AdoptionID": 1,
+    "UniversityID": 100724,
+    "AdoptionDate": "2026-09-11",
+    "UniversityName": "Northbridge University",
+    "BookTitle": "Foundations of Web Development",
+    "CourseCode": "CS-301"
+  },
+  {
+    "AdoptionID": 19,
+    "UniversityID": 100726,
+    "AdoptionDate": "2026-09-15",
+    "UniversityName": "Westmere University",
+    "BookTitle": "Foundations of Web Development",
+    "CourseCode": "CS-301"
+  },
+  {
+    "AdoptionID": 8,
+    "UniversityID": 100727,
+    "AdoptionDate": "2026-10-11",
+    "UniversityName": "Silverbrook University",
+    "BookTitle": "Principles of Database Systems",
+    "CourseCode": "CS-302"
+  },
+  {
+    "AdoptionID": 21,
+    "UniversityID": 100724,
+    "AdoptionDate": "2026-08-10",
+    "UniversityName": "Northbridge University",
+    "BookTitle": "Introduction to Software Engineering",
+    "CourseCode": "CS-303"
+  },
+  {
+    "AdoptionID": 3,
+    "UniversityID": 100726,
+    "AdoptionDate": "2026-08-13",
+    "UniversityName": "Westmere University",
+    "BookTitle": "Introduction to Software Engineering",
+    "CourseCode": "CS-303"
+  },
+  {
+    "AdoptionID": 12,
+    "UniversityID": 100727,
+    "AdoptionDate": "2026-08-15",
+    "UniversityName": "Silverbrook University",
+    "BookTitle": "Algorithms and Data Structures",
+    "CourseCode": "CS-306"
+  },
+  {
+    "AdoptionID": 17,
+    "UniversityID": 100724,
+    "AdoptionDate": "2026-10-13",
+    "UniversityName": "Northbridge University",
+    "BookTitle": "Essentials of Human-Computer Interaction",
+    "CourseCode": "CS-305"
+  },
+  {
+    "AdoptionID": 6,
+    "UniversityID": 100725,
+    "AdoptionDate": "2026-08-16",
+    "UniversityName": "Cedarvale University",
+    "BookTitle": "Algorithms and Data Structures",
+    "CourseCode": "CS-306"
+  },
+  {
+    "AdoptionID": 23,
+    "UniversityID": 100726,
+    "AdoptionDate": "2026-10-12",
+    "UniversityName": "Westmere University",
+    "BookTitle": "Essentials of Human-Computer Interaction",
+    "CourseCode": "CS-305"
+  },
+  {
+    "AdoptionID": 2,
+    "UniversityID": 100725,
+    "AdoptionDate": "2026-10-12",
+    "UniversityName": "Cedarvale University",
+    "BookTitle": "Principles of Database Systems",
+    "CourseCode": "CS-302"
+  },
+  {
+    "AdoptionID": 10,
+    "UniversityID": 100725,
+    "AdoptionDate": "2026-09-13",
+    "UniversityName": "Cedarvale University",
+    "BookTitle": "Applied Computer Networks",
+    "CourseCode": "CS-304"
+  },
+  {
+    "AdoptionID": 15,
+    "UniversityID": 100726,
+    "AdoptionDate": "2026-08-11",
+    "UniversityName": "Westmere University",
+    "BookTitle": "Introduction to Software Engineering",
+    "CourseCode": "CS-303"
+  },
+  {
+    "AdoptionID": 5,
+    "UniversityID": 100724,
+    "AdoptionDate": "2026-10-15",
+    "UniversityName": "Northbridge University",
+    "BookTitle": "Essentials of Human-Computer Interaction",
+    "CourseCode": "CS-305"
+  },
+  {
+    "AdoptionID": 24,
+    "UniversityID": 100727,
+    "AdoptionDate": "2026-08-13",
+    "UniversityName": "Silverbrook University",
+    "BookTitle": "Algorithms and Data Structures",
+    "CourseCode": "CS-306"
+  },
+  {
+    "AdoptionID": 9,
+    "UniversityID": 100724,
+    "AdoptionDate": "2026-08-12",
+    "UniversityName": "Northbridge University",
+    "BookTitle": "Introduction to Software Engineering",
+    "CourseCode": "CS-303"
+  },
+  {
+    "AdoptionID": 20,
+    "UniversityID": 100727,
+    "AdoptionDate": "2026-10-16",
+    "UniversityName": "Silverbrook University",
+    "BookTitle": "Principles of Database Systems",
+    "CourseCode": "CS-302"
+  },
+  {
+    "AdoptionID": 4,
+    "UniversityID": 100727,
+    "AdoptionDate": "2026-09-14",
+    "UniversityName": "Silverbrook University",
+    "BookTitle": "Applied Computer Networks",
+    "CourseCode": "CS-304"
+  },
+  {
+    "AdoptionID": 13,
+    "UniversityID": 100725,
+    "AdoptionDate": "2026-09-16",
+    "UniversityName": "Cedarvale University",
+    "BookTitle": "Foundations of Web Development",
+    "CourseCode": "CS-301"
+  },
+  {
+    "AdoptionID": 7,
+    "UniversityID": 100726,
+    "AdoptionDate": "2026-09-10",
+    "UniversityName": "Westmere University",
+    "BookTitle": "Foundations of Web Development",
+    "CourseCode": "CS-301"
+  },
+  {
+    "AdoptionID": 22,
+    "UniversityID": 100725,
+    "AdoptionDate": "2026-09-11",
+    "UniversityName": "Cedarvale University",
+    "BookTitle": "Applied Computer Networks",
+    "CourseCode": "CS-304"
+  },
+  {
+    "AdoptionID": 11,
+    "UniversityID": 100726,
+    "AdoptionDate": "2026-10-14",
+    "UniversityName": "Westmere University",
+    "BookTitle": "Essentials of Human-Computer Interaction",
+    "CourseCode": "CS-305"
+  },
+  {
+    "AdoptionID": 16,
+    "UniversityID": 100727,
+    "AdoptionDate": "2026-09-12",
+    "UniversityName": "Silverbrook University",
+    "BookTitle": "Applied Computer Networks",
+    "CourseCode": "CS-304"
+  },
+  {
+    "AdoptionID": 18,
+    "UniversityID": 100725,
+    "AdoptionDate": "2026-08-14",
+    "UniversityName": "Cedarvale University",
+    "BookTitle": "Algorithms and Data Structures",
+    "CourseCode": "CS-306"
+  }
+]

@@ -1,6 +1,6 @@
 # Dataset de adopciones académicas
 
-Estado: propuesta de esquema, pendiente de implementación.
+Estado: esquema aprobado por el usuario; dataset sintético creado en [data/adoptions.json](data/adoptions.json).
 
 El PDF exige AdoptionID, UniversityID y una fecha de adopción; no describe
 el resto del esquema ni define el significado de la adopción. Se propone
@@ -8,7 +8,7 @@ interpretarla como la adopción de un libro de texto por una universidad
 para un curso. Los datos serán ficticios y no representarán adopciones
 reales ni el archivo original del libro.
 
-## Contrato propuesto
+## Contrato
 
 | Campo | Tipo | Regla |
 |---|---|---|
@@ -19,7 +19,7 @@ reales ni el archivo original del libro.
 | BookTitle | string | Título ficticio |
 | CourseCode | string | Código de curso ficticio |
 
-Ejemplo ilustrativo, no archivo de datos todavía:
+Ejemplo incluido en el archivo:
 
 ```json
 {
@@ -32,7 +32,7 @@ Ejemplo ilustrativo, no archivo de datos todavía:
 }
 ```
 
-## Cobertura propuesta
+## Cobertura
 
 - 24 registros deterministas, 4 universidades ficticias, IDs únicos de 1 a 24.
 - Al menos 3 registros para UniversityID 100724, incluido AdoptionID 14.
